@@ -29,6 +29,6 @@ Chaque dossier de lab respecte une structure normalisée proche des **LLD (Low-L
 ---
 
 ## 📫 Contact
-* **LinkedIn :** [Hasiniaina ANDRINIRINA](linkedin.com/in/hasiniaina-andrinirina-aab014416)
+* **LinkedIn :** [Hasiniaina ANDRINIRINA](https://wwww.linkedin.com/in/hasiniaina-andrinirina-aab014416)
 * **Email :** hasiniainanics@gmail.com
 * **Certification visée :** Cisco Certified Network Associate (CCNA 200-301)
