@@ -17,7 +17,7 @@ Bienvenue sur mon dépôt de travaux pratiques réseau. Ce portfolio regroupe me
 
 | # | Projet / Lab | Technologies Clés | Fichiers | Statut |
 | :--- | :--- | :--- | :--- | :---: |
-| **01** | [Segmentation d'un réseau d'entreprise](./01-switching-vlans) | VLANs, Trunk 802.1Q, Router-on-a-Stick, DHCP | [Doc](./01-switching-vlans/README.md) • [.pkt](./01-switching-vlans/lab-vlans.pkt) | 🚧 En cours |
+| **01** | [Segmentation d'un réseau d'entreprise](./01-switching-vlans) | VLANs, Trunk 802.1Q, Router-on-a-Stick, DHCP | [Doc](./01-switching-vlans/README.md) • [.pkt](./01-switching-vlans/lab-vlans-router-on-a-stick.pkt) | 🚧 En cours |
 
 ## 📋 Standards de Documentation Appliqués
 Chaque dossier de lab respecte une structure normalisée proche des **LLD (Low-Level Design)** d'entreprise :
