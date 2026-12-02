@@ -11,8 +11,8 @@ Bienvenue sur mon dépôt de travaux pratiques réseau. Ce portfolio regroupe me
 * **Services IP :** DHCP (Serveur & Relay Agent), NAT / PAT, DNS, NTP, Syslog, SNMP.
 * **Sécurité & Administration :** Listes de contrôle d'accès (ACL Standard et Étendues), SSHv2, sécurisation des accès console/VTY.
 
-[!NOTE]
->Ce référentiel représente la feuille de route complète de ce portfolio. Les technologies qui ne figurent pas encore dans le catalogue font l'objet de laboratoires actuellement en préparation. 
+> [!NOTE]
+> Ce référentiel représente la feuille de route complète de ce portfolio. Les technologies qui ne figurent pas encore dans le catalogue font l'objet de laboratoires actuellement en préparation. 
 
 ---
 
