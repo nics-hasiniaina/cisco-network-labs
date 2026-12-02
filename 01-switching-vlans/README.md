@@ -24,7 +24,7 @@
 
 ## 4. Déploiement et configuration clé
 
-*(Note : Les configurations complètes sont disponibles dans le dossier `/configs`)*
+*(Note : Les configurations complètes sont disponibles dans le dossier [**/configs**](./configs))*
 
 ### Commutateur SW1 (Création des VLANs, access et Trunk)
 
