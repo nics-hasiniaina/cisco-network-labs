@@ -96,7 +96,8 @@ ip dhcp pool INVITES
  default-router 192.168.30.1
  dns-server 8.8.8.8
 !
-access-list 100 deny tcp 192.168.30.0 0.0.0.255 host 192.168.20.2 eq 80
+access-list 100 deny ip 192.168.30.0 0.0.0.255 192.168.10.0 0.0.0.255
+access-list 101 deny ip 192.168.30.0 0.0.0.255 192.168.20.0 0.0.0.255
 access-list 100 permit ip any any
 !
 interface gi0/0.30
@@ -157,6 +158,7 @@ Pool INVITES :
  Current index        IP address range                    Leased/Excluded/Total
  192.168.30.1         192.168.30.1     - 192.168.30.254    1    / 3     / 254
 ```
+
 - [x] Voir les adresses IP attribuées:
 
 ```text
@@ -168,4 +170,36 @@ IP address       Client-ID/              Lease expiration        Type
 192.168.30.2     00D0.BC51.3467           --                     Automatic
 ```
 
+- [x] Vérifier l'ACL:
+
+**(Pinguer le serveur dans le VLAN 20 depuis un laptop invité)**
+
+```text
+C:\>ping 192.168.20.2
+
+Pinging 192.168.20.2 with 32 bytes of data:
+
+Reply from 192.168.30.1: Destination host unreachable.
+Reply from 192.168.30.1: Destination host unreachable.
+Reply from 192.168.30.1: Destination host unreachable.
+Reply from 192.168.30.1: Destination host unreachable.
+
+Ping statistics for 192.168.20.2:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+```
+
+**(Vérification avec `show access-lists` dans le routeur)**
+
+```text
+Extended IP access list 100
+    10 deny ip 192.168.30.0 0.0.0.255 192.168.10.0 0.0.0.255 (12 match(es))
+    20 deny ip 192.168.30.0 0.0.0.255 192.168.20.0 0.0.0.255 (8 match(es))
+    30 permit ip any any (6 match(es))
+```
+
+
 ## 6. Retour d'Expérience (Troubleshooting)
+
+|Problème|Cause|Solution|
+| :---: | :---: | :---: |
+|Tous les traffics su VLAN 30 (INVITÉS) sont bloqués|ACL mal configuré|Ajout d'une nouvelle règle qui autorise les traffics vers les destinations non intérdites: `access-list 100 permit ip any any`|
