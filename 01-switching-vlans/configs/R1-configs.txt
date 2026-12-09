@@ -1,6 +1,6 @@
 Building configuration...
 
-Current configuration : 1679 bytes
+Current configuration : 1746 bytes
 !
 version 15.1
 no service timestamps log datetime msec
@@ -102,7 +102,8 @@ ip classless
 ip flow-export version 9
 !
 !
-access-list 100 deny tcp 192.168.30.0 0.0.0.255 host 192.168.20.2 eq www
+access-list 100 deny ip 192.168.30.0 0.0.0.255 192.168.10.0 0.0.0.255
+access-list 100 deny ip 192.168.30.0 0.0.0.255 192.168.20.0 0.0.0.255
 access-list 100 permit ip any any
 !
 !
