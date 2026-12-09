@@ -202,4 +202,4 @@ Extended IP access list 100
 
 |Problème|Cause|Solution|
 | :---: | :---: | :---: |
-|Tous les traffics su VLAN 30 (INVITÉS) sont bloqués|ACL mal configuré|Ajout d'une nouvelle règle qui autorise les traffics vers les destinations non intérdites: `access-list 100 permit ip any any`|
+|Tous les traffics du VLAN 30 (INVITÉS) sont bloqués|ACL mal configuré|Ajout d'une nouvelle règle qui autorise les traffics vers les destinations non intérdites: `access-list 100 permit ip any any`|
