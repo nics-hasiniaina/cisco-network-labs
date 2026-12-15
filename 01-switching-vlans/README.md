@@ -20,6 +20,7 @@
 | **PC - IT** | Fa0 | 10 | DHCP | DHCP | Poste client IT |
 | **PC1 - RH** | Fa0 | 20 | DHCP | DHCP | Poste client RH |
 | **PC2 - RH** | Fa0 | 20 | DHCP | DHCP | Poste client RH |
+| **Server-PT** | Fa0 | 20 | 192.168.20.2/24 | 192.168.20.1 | Serveur web |
 | **Laptop - Invité** | Fa0 | 30 | DHCP | DHCP | Poste client Invité |
 
 ## 4. Déploiement et configuration clé
