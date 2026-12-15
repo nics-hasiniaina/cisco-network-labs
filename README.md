@@ -21,7 +21,7 @@ Bienvenue sur mon dépôt de travaux pratiques réseau. Ce portfolio regroupe me
 | # | Projet / Lab | Technologies Clés | Fichiers | Statut |
 | :--- | :--- | :--- | :--- | :---: |
 | **01** | [Segmentation d'un réseau d'entreprise](./01-switching-vlans) | VLANs, Trunk 802.1Q, Router-on-a-Stick, DHCP, ACL | [Doc](./01-switching-vlans/README.md) • [.pkt](./01-switching-vlans/lab-vlans-router-on-a-stick.pkt) | ✅ Terminé |
-|**02**| [Routage OSPF multiaire](./02-ospf-multiarea)|OSPF, DHCP, ACL| - |🗓️ Planifié|
+|**02**| [Routage OSPF à zone multiple](./02-ospf-multiarea)|OSPF| [Doc](./02-ospf-multiarea/README.md) • [.pkt](./02-ospf-multiarea/lab-ospf-multiarea.pkt) |🚧 En cours|
 |**03**|[Routage inter-vlan avec Switch L3 - SVI](./03-svi)|VLAN, SVI, ACL, DHCP| - |🗓️ Planifié|
 
 ## 📋 Standards de Documentation Appliqués
