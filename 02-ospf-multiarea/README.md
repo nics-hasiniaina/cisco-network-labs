@@ -173,3 +173,6 @@ Aucun problème majeur n'a été rencontré lors de la réalisation de ce Lab. L
 - *Rôle des ABR (Area Border Routers) dans la communication entre les différentes zones OSPF.*
 - *Avantages du protocol OSPF.*
 - *Importance de la vérification des routes après configuration.*
+
+### Bilan
+Ce Lab a permis de mettre en pratique le fonctionnement d'OSPF Multiarea, notamment la segmentation du réseau en plusieurs zones et le rôle des ABR dans l'échange des informations de routage.
