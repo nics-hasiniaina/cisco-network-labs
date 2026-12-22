@@ -21,10 +21,10 @@
 | **R3** | Gi0/1 | N/A | 20.20.20.2/30 | N/A | Lien vers R1 |
 | **R2** | Gi0/2 | N/A | 1.1.1.1/30 | N/A | Lien vers R4 |
 | **R3** | Gi0/2 | N/A | 2.2.2.1/30 | N/A | Lien vers R6 |
-| **R4** | Gi0/0 | N/A | 1.1.1.2/30 | N/A | Border router entre area **0** et **1** |
-| **R4** | Gi0/1 | N/A | 192.168.10.1/24 | N/A | Border router entre area **0** et **1** - Lien vers R2 |
+| **R4** | Gi0/0 | N/A | 1.1.1.2/30 | N/A | Border router entre area **0** et **1** - Lien vers R2 |
+| **R4** | Gi0/1 | N/A | 192.168.10.1/24 | N/A | Border router entre area **0** et **1** - Lien vers R5 |
 | **R5** | Gi0/0 | N/A | 192.168.10.1/24 | N/A | Lien vers R4 |
-| **R6** | Gi0/0 | N/A | 2.2.2.2/30 | N/A | Border router entre area **0** et **2** - Lien vers R5 |
+| **R6** | Gi0/0 | N/A | 2.2.2.2/30 | N/A | Border router entre area **0** et **2** - Lien vers R3 |
 | **R6** | Gi0/1 | N/A | 192.168.20.1/24 | N/A | Border router entre area **0** et **2** - Lien vers R7 |
 | **R7** | Gi0/0 | N/A | 192.168.20.2/24 | N/A | Lien vers R6 |
 
