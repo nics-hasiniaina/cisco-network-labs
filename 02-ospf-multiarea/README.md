@@ -160,7 +160,7 @@ Tracing the route to 192.168.20.2
   6   192.168.20.2    0 msec    0 msec    0 msec    
 ```
 
- - **Résultat:** *Les paquets changer de chemin, ils passe par **R1** au lieu de passer directement de **R2** à **R3**. Ça prouve que OSPF a déjà fait son travail.*
+ - **Résultat:** *Les paquets change de chemin, ils passe par **R1** au lieu de passer directement de **R2** à **R3**. Ça prouve que OSPF a déjà fait son travail.*
 
 ## 6. Retour d'expéricence
 
