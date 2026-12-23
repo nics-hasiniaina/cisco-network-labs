@@ -201,6 +201,19 @@ Extended IP access list 100
 
 ## 6. Retour d'Expérience (Troubleshooting)
 
+### Difficultés rencontrées
+
 |Problème|Cause|Solution|
 | :---: | :---: | :---: |
 |Tous les traffics du VLAN 30 (INVITÉS) sont bloqués|ACL mal configuré|Ajout d'une nouvelle règle qui autorise les traffics vers les destinations non intérdites: `access-list 100 permit ip any any`|
+
+### Points clés retenus
+
+- *Importance de la segmentation du réseau en VLANs*
+- *La restriction d'accès avec ACL etendu*
+- *L'avantage du DHCP et du router on a stick*
+- *Nécessité de vérifier les VLANs autorisés dans le port trunk*
+
+### Bilan
+
+Ce Lab m'a permis de mettre en pratique l'isolation des différentes services d'une entreprise, la mise en place des règles ACL afin de retreindre l'accès INVITÉS, et la configuration d'un serveur DHCP sur un routeur CISCO qui est vraiment indespensable pour gagner du temps. 
